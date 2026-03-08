@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dom Assigment Ten</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" async></script>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Todo List</h1>
+
+      <!-- input & add button -->
+      <div class="input-panel">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="e.g., review PR"
+          autofocus
+        />
+        <button id="addButton">Add task</button>
+      </div>
+
+      <!-- clear all button  -->
+      <button class="clear-btn" id="clearAllBtn">Clear all tasks</button>
+
+      <!-- task list -->
+      <ul id="taskList"></ul>
+
+      <!-- optional counter for clarity -->
+      <div class="footer-bar">
+        <span class="task-counter" id="counter">0 Tasks</span>
+      </div>
+    </div>
+  </body>
+</html>
